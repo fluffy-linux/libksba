@@ -857,7 +857,7 @@ _ksba_cms_parse_enveloped_data_part_1 (ksba_cms_t cms)
   unsigned long off, len;
   char *cont_oid = NULL;
   char *algo_oid = NULL;
-  char *algo_parm = NULL;
+  unsigned char *algo_parm = NULL;
   size_t algo_parmlen = 0;
   int algo_parmtype = 0;
   struct value_tree_s *vt, **vtend;
@@ -976,7 +976,8 @@ _ksba_cms_parse_enveloped_data_part_1 (ksba_cms_t cms)
                                       &encr_cont_len, &encr_cont_ndef,
                                       &cont_oid,
                                       &algo_oid,
-                                      &algo_parm, &algo_parmlen, &algo_parmtype,
+                                      (char **)&algo_parm,
+                                      &algo_parmlen, &algo_parmtype,
                                       &has_content);
   if (err)
     return err;
