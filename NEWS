@@ -1,5 +1,7 @@
-Noteworthy changes in version 1.9.3 (unreleased) [C25/A17/R_]
+Noteworthy changes in version 1.9.3 (2026-12-28) [C25/A17/R3]
 ------------------------------------------------
+
+ * Fix GCM parameter parsing signed/unsigned bug.  [T8645]
 
  Release-info: https://dev.gnupg.org/T8566
 
