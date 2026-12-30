@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # mkerrors - Extract error strings from ksba.h
 #            and create C source for ksba_strerror
 #       Copyright (C) 2001 g10 Code GmbH
